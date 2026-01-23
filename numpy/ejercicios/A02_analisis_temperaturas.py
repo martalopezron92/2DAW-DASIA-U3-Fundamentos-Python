@@ -10,7 +10,7 @@ temperaturas = np.array([
     [25, 27, 26, 28, 29, 27, 26]   # Valencia
 ])
 
-# TODO:
+
 # 1. Temperatura media por ciudad
 print(np.mean(temperaturas, axis=1))
 
@@ -19,6 +19,7 @@ print(np.mean(temperaturas, axis=0))
 
 # 3. Día más caluroso en cada ciudad
 print(np.argmax(temperaturas, axis=1))
+
 
 # 4. Ciudad con mayor temperatura registrada
 max_temp = np.max(temperaturas, axis=1)

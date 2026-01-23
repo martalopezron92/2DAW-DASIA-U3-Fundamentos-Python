@@ -6,9 +6,10 @@ imagen = np.random.randint(0, 256, size=(5, 5))
 print("Imagen original:")
 print(imagen)
 
-# TODO:
 # 1. Normalizar la imagen (valores entre 0 y 1)
-
+imagen_normalizada = imagen / 255.0
+print("Imagen normalizada:") 
+print(imagen_normalizada)
 
 # 2. Aplicar umbral: píxeles > 128 = 255, resto = 0 (binarización)
 
